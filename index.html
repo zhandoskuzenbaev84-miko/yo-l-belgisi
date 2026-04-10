@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background-image:  url("data:image/jpeg;base64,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");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+     
+    </style>
+</head>
+<body class="min-h-screen flex items-center justify-center p-4">
+
+    <div id="start-screen" class="max-w-md w-full bg-white/95 backdrop-blur-sm rounded-3xl shadow-2xl p-10 text-center transition-all transform hover:scale-105 border border-white/20">
+        <div class="text-7xl mb-6 ">🚦</div>
+        <h1 class="text-3xl font-extrabold text-slate-900 mb-6 leading-tight">Yo‘l belgilari<br><span class="text-indigo-600">testi</span></h1>
+        <p class="text-slate-600 mb-10 text-lg">Prava olishga tayyorlaning. Testlar bilan</p>     
+        <button id="open-modal" class="w-full bg-indigo-600 hover:bg-indigo-700 text-white text-lg font-bold py-4 rounded-2xl transition-all shadow-lg shadow-indigo-200 active:scale-95">
+            Testni boshlash
+        </button>
+    </div>
+
+    <div id="modal" class="  fixed inset-0 modal-bg hidden items-center justify-center z-50 p-4 transition-opacity duration-300">
+        <div class="bg-white w-full max-w-md rounded-3xl p-10 shadow-2xl animate-in fade-in zoom-in duration-300 border border-slate-100">
+            <div class="flex justify-between items-center mb-8">
+                <h2 class="text-2xl font-bold text-slate-900">Test sozlamalari</h2>
+                <span class="text-3xl">⚙️</span>
+            </div>
+            
+            <div class="space-y-6 ">
+                <div>
+                    <label class="block text-sm font-semibold text-slate-700 mb-2">Ism-familiyangiz</label>
+                    <input type="text" id="user-name" class="w-full border border-slate-200 bg-slate-50 rounded-xl p-4 focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none transition" placeholder="Ismingiz">
+                </div>
+
+                <div>
+                    <label class="block text-sm font-semibold text-slate-700 mb-2">Savollar soni</label>
+                    <select id="difficulty" class="w-full border border-slate-200 bg-slate-50 rounded-xl p-4 outline-none cursor-pointer focus:ring-2 focus:ring-indigo-500">
+                        <option value="24">Oson</option>
+                        <option value="50">O'rtacha</option>
+                        <option value="100">Qiyin</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label class="block text-sm font-semibold text-slate-700 mb-2">Vaqt limiti (daqiqada)</label>
+                    <div class="relative">
+                        <input type="number" id="time-limit" value="3" min="1" max="60" class="w-full border border-slate-200 bg-slate-50 rounded-xl p-4 outline-none focus:ring-2 focus:ring-indigo-500">
+                        <span class="absolute right-4 top-4 text-slate-400">min</span>
+                    </div>
+                </div>
+
+                <button id="start-game" class="w-full bg-emerald-500 hover:bg-emerald-600 text-white font-bold py-4 rounded-xl mt-6 transition-all shadow-lg shadow-emerald-100 active:scale-95 text-lg">
+                    Chetga chiqdik! 🚀
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div id="quiz-screen" class="hidden max-w-3xl w-full bg-white/95 backdrop-blur-sm rounded-3xl shadow-2xl overflow-hidden border border-white/20">
+        <div class="bg-slate-900 p-5 text-white flex justify-between items-center px-10 border-b border-slate-700">
+            <div class="flex items-center gap-3">
+                <div class="bg-slate-700 p-3 rounded-full text-xl">👤</div>
+                <div class="flex flex-col">
+                    <span class="text-xs text-slate-400">Haydovchi</span>
+                    <span id="display-name" class="font-bold text-lg">---</span>
+                </div>
+            </div>
+            <div class="text-center bg-slate-800 py-2 px-6 rounded-2xl border border-slate-700">
+                <span class="text-xs text-slate-400 block mb-1">Qolgan vaqt</span>
+                <span id="timer" class="text-3xl font-mono font-bold text-yellow-400 tracking-wider">00:00</span>
+            </div>
+            <div class="text-right flex items-center gap-3">
+                <div class="flex flex-col">
+                    <span class="text-xs text-slate-400">Umumiy Ball</span>
+                    <div id="score" class="text-3xl font-black text-emerald-400">0</div>
+                </div>
+                <div class="bg-slate-700 p-3 rounded-full text-xl">🏆</div>
+            </div>
+        </div>
+
+        <div class="w-full bg-slate-200 h-2">
+            <div id="progress-bar" class="bg-indigo-600 h-2 w-0 transition-all duration-300"></div>
+        </div>
+
+        <div class="p-10">
+            <div class="flex justify-center mb-10 bg-white p-8 rounded-3xl border border-slate-100 shadow-inner sign-img-container">
+                <img id="sign-image" src="" alt="Yuklanmoqda..." class="h-44 object-contain drop-shadow-xl animate-pulse">
+            </div>
+
+            <div id="options-container" class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                </div>
+            
+            <div class="text-center mt-8 text-slate-400 text-sm">
+                Savol: <span id="current-question-num">1</span> / <span id="total-questions-num">0</span>
+            </div>
+        </div>
+    </div>
+
+    <div id="result-screen" class="hidden max-w-md w-full bg-white/95 backdrop-blur-sm rounded-3xl shadow-2xl p-12 text-center border border-white/20">
+        <div id="result-icon" class="text-8xl mb-6">🎉</div>
+        <h2 class="text-4xl font-extrabold text-slate-900 mb-3">Test yakunlandi!</h2>
+        <p id="report-text" class="text-slate-600 mb-8 text-lg px-4"></p>
+        
+        <div class="bg-indigo-50 rounded-2xl p-8 mb-10 border border-indigo-100 shadow-inner">
+            <p class="text-sm text-indigo-600 uppercase tracking-widest font-bold mb-1">Sizning balingiz</p>
+            <p id="final-score" class="text-7xl font-black text-indigo-700">0</p>
+        </div>
+        
+        <button id="restart-btn" class="w-full bg-slate-900 hover:bg-black text-white font-bold py-4 rounded-2xl transition-all text-lg active:scale-95">
+            🔄 Yana bir bor urinib ko‘rish
+        </button>
+    </div>
+      
+
+    <script src="./signs.js"></script>
+    
+
+    </body>
+</html>
+    
